@@ -18,6 +18,8 @@
     h2 { margin: 0 0 8px; font-size: 21px; }
     p { margin: 8px 0 14px; }
     a { color: #69420d; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+    nav { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 1.2rem 0 0; }
     .language { margin-top: 32px; padding-top: 28px; border-top: 2px dashed #ddcba9; }
     footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #ddcba9; color: var(--muted); font-size: 14px; }
     @media (max-width: 480px) { main { margin: 16px auto; border-radius: 18px; } }
@@ -25,12 +27,13 @@
 </head>
 <body>
   <main>
-    <header>
+    <header id="english" lang="en">
       <div class="mark" aria-hidden="true">🧀</div>
       <h1>Privacy Policy</h1>
       <p class="subtitle">Cheese Heist: Mouse Escape</p>
       <p class="updated"><strong>Effective date:</strong> November 25, 2026</p>
     </header>
+    <nav aria-label="Language / 语言"><a href="#english" hreflang="en">English</a><a href="#chinese" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav>
 
     <section aria-labelledby="en-scope">
       <h2 id="en-scope">The short version</h2>
@@ -53,7 +56,7 @@
       <p>If the game’s data practices change, this page will be updated and the effective date will change.</p>
     </section>
 
-    <div class="language" lang="zh-Hans">
+    <div id="chinese" class="language" lang="zh-Hans">
       <header>
         <h1>隐私政策</h1>
         <p class="subtitle">《奶酪大盗：鼠鼠逃脱》</p>
