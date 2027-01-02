@@ -8,3 +8,6 @@
 .dawn>img{background:#172c47}@media(min-width:801px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1080px){.game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 .other-games{margin-top:42px}
+
+/* Keep the studio name legible on narrow phones. */
+.brand{white-space:nowrap}.brand-mark{flex-shrink:0}@media(max-width:470px){.topbar{flex-wrap:wrap}.topbar nav{margin-left:auto}}

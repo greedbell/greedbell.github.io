@@ -1,6 +1,8 @@
-# Greedbell Developer Website
+# GreedBell Games
 
-This is the public marketing/support website for Greedbell games. It contains only public-facing marketing content and icons, not any game source code.
+**Greedy for fun.**
+
+This is the public marketing/support website for GreedBell Games. It contains only public-facing marketing content and icons, not any game source code.
 
 - Website: https://greedbell.github.io/
 - AdMob authorized sellers file: https://greedbell.github.io/app-ads.txt
